@@ -1,6 +1,7 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 using Quartz;
 using Quartz.Spi;
+using MuTian.Sky.Core.Dependency;
 
 namespace MuTian.Sky.Quartz
 {
