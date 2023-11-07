@@ -1,6 +1,7 @@
 
 using Autofac;
 using Autofac.Extensions.DependencyInjection;
+using MuTian.Sky.Core;
 using MuTian.Sky.Core.Extensions;
 using MuTian.Sky.Quartz.Extensions;
 
@@ -22,9 +23,9 @@ namespace MuTian.Sky.Quartz.API.Test
             builder.Host.ConfigureContainer<ContainerBuilder>(containerBuilder =>
             {
                 //containerBuilder.RegisterModule<QuartzManagerModule>();
-                builder.Services.AddAutomaticInjectionModule(containerBuilder);
+                containerBuilder.RegisterModule<MuTianAutomaticInjectionModule>();
+                containerBuilder.RegisterModule<MuTianQuartzModule>();
             });
-            builder.Services.AddMuTianQuartz();
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.

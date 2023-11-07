@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace MuTian.Sky.Quartz.Interfaces
 {
-    public interface IJobManage : IDependencySingleton
+    public interface IJobManage
     {
         Task AddJobAsync(Type jobType, string cron, string name, string group, bool isStartNow);
         Task SchedudlerShutdownAsync();
