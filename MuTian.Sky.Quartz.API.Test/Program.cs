@@ -2,7 +2,6 @@
 using Autofac;
 using Autofac.Extensions.DependencyInjection;
 using MuTian.Sky.Core;
-using MuTian.Sky.Core.Extensions;
 using MuTian.Sky.Quartz.Extensions;
 
 namespace MuTian.Sky.Quartz.API.Test
